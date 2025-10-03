@@ -1,0 +1,1 @@
+const v2 = require('cloudinary')
